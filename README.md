@@ -3,6 +3,7 @@
     <img src="./assets/bg.png" alt="Visit my portfolio" width="100%">
   </a>
 </p>
+
 ## About me
 
 - Full-Stack Developer focused on React, TypeScript, and Node.js
