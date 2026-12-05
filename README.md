@@ -99,8 +99,6 @@ An interactive portfolio featuring a scroll-driven 3D environment, animated mode
 
 **[Live Demo](https://metrakonon.pages.dev)** &nbsp;·&nbsp; **[Source Code](https://github.com/metrakonon/portfolio)**
 
-## Contact
-
 
 ## Contact
 
