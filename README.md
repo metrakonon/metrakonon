@@ -101,7 +101,10 @@ An interactive portfolio featuring a scroll-driven 3D environment, animated mode
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/artem-kononenko-421908432/)
+<a href="https://www.linkedin.com/in/artem-kononenko-421908432/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="16" height="16" alt="LinkedIn" />
+  LinkedIn
+</a>
 [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:kononenko.artem.dev@ukr.net)
 [![Telegram](https://img.shields.io/badge/Telegram-161b22?style=flat-square&logo=telegram&logoColor=26A5E4)](https://t.me/artemfsdev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=googlechrome&logoColor=white)](https://metrakonon.pages.dev)
