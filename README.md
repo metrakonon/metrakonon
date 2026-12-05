@@ -1,5 +1,5 @@
 
-# Hi there, I'm Metrakonon 👋
+# Hi there, I'm Artem Kononenko 👋
 
 ### Full-Stack Developer | React · TypeScript · Node.js
 
@@ -105,7 +105,7 @@ A cross-platform workspace for rich-text notes, visual boards, and document orga
 
 **Tech stack:** React · TypeScript · Tauri · Rust · SQLite · Tiptap · Jotai · Tailwind CSS
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://markis.pages.dev)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://markis.pages.dev) |
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/metrakonon/markis)
 
 ### Phone Catalog — E-Commerce Application
@@ -114,7 +114,7 @@ A responsive device store with fast product search, filtering, sorting, and an i
 
 **Tech stack:** React · TypeScript · Zustand · Node.js · Bootstrap · SCSS · BEM · Swiper
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://fs-mar24-kyrylos-witnesses.github.io/phone-catalog/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://fs-mar24-kyrylos-witnesses.github.io/phone-catalog/) |
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fs-mar24-kyrylos-witnesses/phone-catalog)
 
 ### Personal Portfolio — Interactive 3D Website
@@ -123,13 +123,13 @@ An interactive portfolio featuring a scroll-driven 3D environment, animated mode
 
 **Tech stack:** React · TypeScript · Three.js · Tailwind CSS · Vite
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://metrakonon.pages.dev)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://metrakonon.pages.dev) |
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/metrakonon/portfolio)
 
 ---
 
 ## 📫 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://metrakonon.pages.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/metrakonon)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artem-kononenko-421908432/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://metrakonon.pages.dev)
 
