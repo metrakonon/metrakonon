@@ -54,13 +54,21 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-161b22?style=flat-square)
 
 
-## Selected projects
+
+## Projects
 
 **Markis — Notes & Visual Workspace**
 
 A cross-platform workspace for rich-text notes, visual boards, and document organization.
 
-React · TypeScript · Tauri · Rust · SQLite · Tiptap · Jotai · Tailwind CSS
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=729BC7)
+![Tauri](https://img.shields.io/badge/Tauri-161b22?style=flat-square&logo=tauri&logoColor=24C8D8)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=DEA584)
+![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=74B9FF)
+![Tiptap](https://img.shields.io/badge/Tiptap-161b22?style=flat-square)
+![Jotai](https://img.shields.io/badge/Jotai-161b22?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 
 **[Live Demo](https://markis.pages.dev)** &nbsp;·&nbsp; **[Source Code](https://github.com/metrakonon/markis)**
 
@@ -68,7 +76,14 @@ React · TypeScript · Tauri · Rust · SQLite · Tiptap · Jotai · Tailwind CS
 
 A responsive device store with fast product search, filtering, and sorting.
 
-React · TypeScript · Zustand · Node.js · Bootstrap · SCSS · BEM · Swiper
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=729BC7)
+![Zustand](https://img.shields.io/badge/Zustand-161b22?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=8DB482)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-161b22?style=flat-square&logo=bootstrap&logoColor=7952B3)
+![SCSS](https://img.shields.io/badge/SCSS-161b22?style=flat-square&logo=sass&logoColor=CC6699)
+![BEM](https://img.shields.io/badge/BEM-161b22?style=flat-square&logo=bem&logoColor=white)
+![Swiper](https://img.shields.io/badge/Swiper-161b22?style=flat-square&logo=swiper&logoColor=6332F6)
 
 **[Live Demo](https://fs-mar24-kyrylos-witnesses.github.io/phone-catalog/)** &nbsp;·&nbsp; **[Source Code](https://github.com/fs-mar24-kyrylos-witnesses/phone-catalog)**
 
@@ -76,7 +91,11 @@ React · TypeScript · Zustand · Node.js · Bootstrap · SCSS · BEM · Swiper
 
 An interactive portfolio featuring a scroll-driven 3D environment, animated models, and dynamic camera movement.
 
-React · TypeScript · Three.js · Tailwind CSS · Vite
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=729BC7)
+![Three.js](https://img.shields.io/badge/Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Vite](https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=767CE9)
 
 **[Live Demo](https://metrakonon.pages.dev)** &nbsp;·&nbsp; **[Source Code](https://github.com/metrakonon/portfolio)**
 
