@@ -5,7 +5,7 @@
 - Focused on building scalable, maintainable, and user-friendly applications
 - Friendly, approachable, and easy to collaborate with
 - Curious about new technologies and continuous professional growth
-- English proficiency — Upper-Intermediate (B2)
+- English proficiency — Upper-Intermediate
 
 
 ## Skills
